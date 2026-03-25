@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>알록달록 구구단 퍼즐!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 상단 헤더 (점수 및 콤보) -->
+        <header class="game-header">
+            <div class="score-box">
+                <span class="star-icon">⭐</span>
+                <span id="score">0</span>
+            </div>
+            <div class="combo-box" id="combo-box">
+                <span id="combo">0</span> 콤보! 🔥
+            </div>
+        </header>
+
+        <!-- 메인 문제 영역 -->
+        <main class="question-area">
+            <div class="question-card" id="question-card">
+                <span id="num1">?</span>
+                <span class="multiply-sign">×</span>
+                <span id="num2">?</span>
+            </div>
+        </main>
+
+        <!-- 피드백(정답/오답) 팝업 텍스트 -->
+        <div class="feedback-text" id="feedback-text"></div>
+
+        <!-- 하단 보기 버튼 4개 -->
+        <section class="answers-area">
+            <button class="answer-btn" id="btn0">?</button>
+            <button class="answer-btn" id="btn1">?</button>
+            <button class="answer-btn" id="btn2">?</button>
+            <button class="answer-btn" id="btn3">?</button>
+        </section>
+
+        <!-- 게임 오버 / 결과 모달 -->
+        <div class="modal hidden" id="game-modal">
+            <div class="modal-content">
+                <h2 id="modal-title">우와 대단해! 🎉</h2>
+                <p>최종 점수: <span id="final-score">0</span>점</p>
+                <button id="restart-btn" class="action-btn">다시 하기 🚀</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
